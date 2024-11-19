@@ -1,4 +1,4 @@
-# Prime Numbers
+# generate_smpl_motion
 
 みなさん、好きですよね？素数。
 
