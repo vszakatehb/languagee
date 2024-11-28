@@ -1,4 +1,4 @@
-# generate_smpl_motion
+# SetucoCMS
 
 みなさん、好きですよね？素数。
 
