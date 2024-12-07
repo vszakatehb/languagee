@@ -1,4 +1,4 @@
-# SetucoCMS
+# metaPepperApps
 
 みなさん、好きですよね？素数。
 
