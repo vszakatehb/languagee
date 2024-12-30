@@ -1,4 +1,4 @@
-# Annotationfactories
+# Quantarion
 
 みなさん、好きですよね？素数。
 
