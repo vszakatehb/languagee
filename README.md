@@ -1,4 +1,4 @@
-# Quantarion
+# languagee
 
 みなさん、好きですよね？素数。
 
